@@ -25,6 +25,10 @@ from torch.utils.data import DataLoader
 import torchvision.transforms as transforms
 import matplotlib.pyplot as plt
 import os
+import ssl
+
+# Fix for macOS SSL certificate errors when downloading datasets
+ssl._create_default_https_context = ssl._create_unverified_context
 
 
 # =============================================================================
