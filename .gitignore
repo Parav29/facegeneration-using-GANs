@@ -4,3 +4,7 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .DS_Store
+data/
+dataset/
+celeb_dataset/
+celeba/

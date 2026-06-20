@@ -5,3 +5,4 @@ tqdm
 mlxtend
 torchmetrics
 jupyter
+tensorboard
